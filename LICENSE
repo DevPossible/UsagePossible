@@ -1,0 +1,121 @@
+UsagePossible End User License Agreement
+
+Copyright (c) 2026 DevPossible LLC All rights reserved.
+
+This agreement is between you and DevPossible LLC ("DevPossible"). It covers
+the UsagePossible application, its installers and its updates (the "Software").
+By installing or using the Software you accept it. If you do not accept it, do
+not install or use the Software. If you use the Software for an organization,
+you accept this agreement for that organization too, and "you" includes it.
+
+1. License
+
+DevPossible grants you a non-exclusive, non-transferable license to install and
+use the Software, subject to this agreement. The Software is
+licensed, not sold. DevPossible keeps all rights it does not grant here.
+
+2. Free edition
+
+You may use the Software without a license key, for personal or commercial
+purposes, with the limits the Software enforces.
+
+3. License keys
+
+A purchased license key removes the free edition's limits. What it allows
+depends on who it is for and how it was bought.
+
+Who may use it:
+
+  a. A personal license or personal bundle subscription is for one individual,
+     who may use it for personal or work tasks. It is not a license for an
+     organization, and may not be shared among its people.
+  b. An enterprise license or enterprise bundle subscription is for an
+     organization and is sold per seat. The organization needs one seat for each
+     person who uses the Software.
+
+Which versions it covers:
+
+  c. A UsagePossible license, personal or enterprise, is a one-time purchase that
+     does not expire. It covers every release of the major version it was bought
+     for (a 1.x license covers all 1.x releases). A later major version needs a
+     new purchase.
+  d. An AIPossible or EverythingPossible bundle is a subscription. It covers
+     every version, including new major versions, while the subscription lasts.
+     When it ends, the Software returns to the free edition.
+
+A personal UsagePossible license may be active on up to five computers at the
+same time. Every other key may be active on as many computers as its activation
+limit allows. You may deactivate a computer to move an activation. You may not
+sell, share or publish your key, except that an organization may give an
+enterprise key to the people who hold its seats.
+
+The Software contacts the license service run by Polar (polar.sh) to activate,
+check and deactivate a key. It sends the key, an activation identifier and the
+computer's name. A license that cannot be checked for an extended period stops
+unlocking the Software until it can be checked again.
+
+DevPossible may disable a key that was refunded, charged back, obtained
+fraudulently or used in breach of this agreement. Payment, taxes and refunds are
+handled as stated at the time of purchase.
+
+4. Restrictions
+
+Except where the law or a third-party license permits it despite this agreement,
+you may not:
+
+  a. copy or distribute the Software, other than the unmodified installer as
+     downloaded from DevPossible for your own use or your organization's;
+  b. modify, reverse engineer, decompile or disassemble the Software;
+  c. remove or work around its license checks or limits;
+  d. rent, lease, resell or offer the Software as a service; or
+  e. remove its copyright or license notices.
+
+5. Third-party software
+
+The Software includes third-party components. Each remains under its own
+license. Where such a license gives you rights that this agreement would
+otherwise restrict, the third-party license prevails for that component. The
+notices are included with the Software: see About, or run
+"usagepossible --export-licenses <new-folder>".
+
+6. Accounts you connect
+
+The Software signs in to the AI subscriptions, API accounts and other services
+you connect and reads their usage, spend and plan information. Connect only
+accounts you own or are authorized to manage. You are responsible for that
+authorization. Your data, settings and credentials stay on the computer that
+runs the Software, except for what it sends to the services you connect, the
+notifications you configure it to send, and what an AI agent you give access to
+reads. Those services and agents are not part of the Software and remain under
+their own terms.
+
+7. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE AND NON-INFRINGEMENT. DEVPOSSIBLE DOES NOT WARRANT THAT THE
+SOFTWARE IS ERROR-FREE, THAT THE USAGE, SPEND AND LIMIT FIGURES IT SHOWS ARE
+COMPLETE OR CORRECT, OR THAT AN ALERT WILL BE SENT IN TIME.
+
+8. Limitation of liability
+
+TO THE EXTENT THE LAW ALLOWS, DEVPOSSIBLE IS NOT LIABLE FOR ANY INDIRECT,
+INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOSS OF DATA,
+PROFITS OR BUSINESS, ARISING FROM THE SOFTWARE. DEVPOSSIBLE'S TOTAL LIABILITY
+IS LIMITED TO THE GREATER OF WHAT YOU PAID FOR THE SOFTWARE OR USD 25.
+
+Some places do not allow these exclusions, so parts of sections 7 and 8 may not
+apply to you, and nothing here limits rights you have by law that cannot be
+limited.
+
+9. Ending this agreement
+
+This agreement ends if you break it. When it ends you must stop using the
+Software and delete your copies. Sections 4, 5, 7, 8 and 9 continue to apply.
+
+10. General
+
+This agreement is the whole agreement about the Software. If part of it cannot
+be enforced, the rest stays in effect. DevPossible may change it for a later
+version of the Software; the agreement shipped with a version applies to that
+version.
